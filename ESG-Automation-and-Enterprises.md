@@ -1,7 +1,7 @@
 ![image](https://lh6.googleusercontent.com/DQpW7_yzk8la7GlT8f0_b8RckzrtcD6LG-eVhJpho3ApJrCskT5Dz9nq6xhdOOTRaqRPhbf5R1Mb_iiRTROkVWqS4nDx47vb1EBljIJmQlWujd5fyaSE0MZ-ERGLcie6Os-hkPdi)Environmental, sustainability, and governance practices are essential factors in today’s corporate world. It is so because the investors today focus on businesses that are more responsive to the global climate. Besides, the consumers are also more welcoming to such businesses. 
 
 
-Keeping the [importance of ESG](https://insights.diligent.com/ESG) data in mind, corporate managers and executives are focused on enhancing the accuracy and timeliness of ESG data records. For this, they are using automation. So let us study the subject in detail to have a clearer picture. 
+Keeping the [importance of ESG](http://howcaniloseweight-fast.com/) data in mind, corporate managers and executives are focused on enhancing the accuracy and timeliness of ESG data records. For this, they are using automation. So let us study the subject in detail to have a clearer picture. 
  
 
 
